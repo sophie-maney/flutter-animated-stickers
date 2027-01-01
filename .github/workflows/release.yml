@@ -152,7 +152,7 @@ jobs:
 
       # setup-dart exchanges the job's OIDC token for a pub.dev publishing
       # token and stores it where `pub` (also behind `flutter pub`) reads it.
-      - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b # v1.8.2
+      - uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91 # v1.9.0
 
       - name: Publish
         run: fvm flutter pub publish --force --directory "$RUNNER_TEMP/pkg"
